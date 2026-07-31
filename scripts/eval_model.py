@@ -129,7 +129,7 @@ def evaluate_gsm8k(
     if max_new_tokens <= 128:
         max_new_tokens = 512
 
-    dataset = load_dataset("gsm8k", "main", split="test", streaming=True)
+    dataset = load_dataset("openai/gsm8k", "main", split="test", streaming=True)
     tokenizer.padding_side = "left"
     device = get_model_device(model)
 
